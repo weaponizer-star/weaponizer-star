@@ -42,8 +42,8 @@ I'm a developer interested in turning everyday problems into useful web applicat
 | Project | Overview | Access |
 | --- | --- | --- |
 | **Developer Portfolio** | Personal portfolio showcasing development work and technical interests. | [Visit website](https://port-folio.amitstudio.workers.dev/) |
-| **DC Helpdesk** | Internal support ticket and issue management system. | Internal application |
-| **DC Camera Management** | Camera audit and complaint review workspace with spreadsheet integration and reporting. | Internal application |
+| **DC Helpdesk** | Internal support ticket and issue management system. | [Open login page](https://dcdesk.amitstudio.workers.dev/) |
+| **DC Camera Management** | Camera audit and complaint review workspace with spreadsheet integration and reporting. | [Open login page](https://dc-camera-management.amitstudio.workers.dev/) |
 
 ## Selected public repositories
 
