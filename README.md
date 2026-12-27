@@ -9,6 +9,8 @@
 </p>
 
 <p align="center">
+  <a href="https://port-folio.amitstudio.workers.dev/">Portfolio</a>
+  ·
   <a href="https://github.com/weaponizer-star?tab=repositories">Explore repositories</a>
   ·
   <a href="https://github.com/weaponizer-star?tab=overview">GitHub activity</a>
@@ -34,6 +36,14 @@ I'm a developer interested in turning everyday problems into useful web applicat
 | Data | SQL · SQLite |
 | Cloud & deployment | Cloudflare Workers · D1 · GitHub · Git |
 | Development | VS Code · REST APIs · Progressive Web Apps |
+
+## Featured projects
+
+| Project | Overview | Access |
+| --- | --- | --- |
+| **Developer Portfolio** | Personal portfolio showcasing development work and technical interests. | [Visit website](https://port-folio.amitstudio.workers.dev/) |
+| **DC Helpdesk** | Internal support ticket and issue management system. | Internal application |
+| **DC Camera Management** | Camera audit and complaint review workspace with spreadsheet integration and reporting. | Internal application |
 
 ## Selected public repositories
 
